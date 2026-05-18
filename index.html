@@ -2571,6 +2571,39 @@
       </div>
     </div>
   </section>
+  <!-- TEAM -->
+  <style>
+    #team { padding: 7rem 4rem; border-bottom: 1px solid var(--light-rule); }
+    .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; max-width: 1200px; margin: 0 auto; }
+    .team-avatar-box { aspect-ratio: 4/5; width: 100%; max-width: 400px; margin: 0 auto; background: rgba(255,255,255,0.02); border: 1px solid var(--light-rule); position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .team-avatar-box::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(255,255,255,0.03), transparent); pointer-events: none; }
+    @media (max-width: 900px) {
+      #team { padding: 5rem 1.6rem; }
+      .team-grid { grid-template-columns: 1fr; gap: 4rem; }
+      .team-avatar-box { max-width: 320px; }
+    }
+  </style>
+  <section id="team">
+    <div class="team-grid">
+      <div class="reveal">
+        <p class="section-label">The Analyst</p>
+        <h2 class="section-title" style="margin-bottom: 2rem;">Built on<br><em>experience.</em></h2>
+        <p style="font-size: 1.1rem; color: rgba(245,243,239,0.72); font-weight: 300; line-height: 1.85; margin-bottom: 2rem; max-width: 480px;">
+          Hawthorne & Fletcher was founded by <strong>Pablo Rodriguez</strong>. With a background spanning fundamental equity analysis, financial modelling, and sector coverage, the focus is on research that endures beyond the next earnings call.
+        </p>
+        <p style="font-size: 1.1rem; color: rgba(245,243,239,0.72); font-weight: 300; line-height: 1.85; margin-bottom: 3rem; max-width: 480px;">
+          Our analysis builds from first principles rather than consensus models — asking whether a business is genuinely good, at what price, and why.
+        </p>
+        <a href="about.html" class="btn-ghost">Read Full Bio</a>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="team-avatar-box">
+          <div style="font-family: 'Playfair Display', serif; font-size: 5rem; font-weight: 900; color: rgba(245,243,239,0.15); line-height: 1; margin-bottom: 0.5rem;">PR</div>
+          <div style="font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(136,136,136,0.4);">Lead Analyst</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- RESEARCH / BLOG -->
   <section id="research">
